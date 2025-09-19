@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Second Page</title>
+</head>
+
+<body>
+    <div>
+        <h1>NESTED LIST AND TABLE</h1><br>
+        <!-- Nested list -->
+        <h2>Nested Lists</h2>
+        <p>A nested list is a list inside another list. You can nest &lt;ol&gt; (ordered list) and &lt;ul&gt; (unordered
+            list)
+            inside each other.</p>
+        <b>Syntax:</b><br>
+        <table border="1">
+            <tr>
+                <td>
+                    <pre>
+        &lt;ul&gt;
+            &lt;li&gt;Fruits
+                &lt;ul&gt;
+                    &lt;li&gt;Apple&lt;/li&gt;          
+                    &lt;li&gt;Mango&lt;/li&gt;        
+                &lt;/ul&gt;                          
+            &lt;/li&gt;                            
+            &lt;li&gt; Vegetables &lt;/li&gt;
+        &lcy;/ul&gt;
+       </pre>
+                </td>
+            </tr>
+        </table>
+        <b>Output:</b>
+        <ul>
+            <li>Fruits
+                <ul>
+                    <li>Apple</li>
+                    <li>Mango</li>
+                </ul>
+            </li>
+            <li>Vegetables</li>
+        </ul>
+
+        <!-- tables -->
+        <h2>Tables</h2>
+        <p>Tables are used to display data in rows and columns.</p>
+        <b>Basic table example code:</b>
+
+        <pre>
+          &lt;table  border="1"&gt;
+             &lt;tr&gt;
+                 &lt;th&gt;Name&lt;th&gt;
+                 &lt;th&gt;Age&lt;th&gt;
+            &lt;/tr&gt;
+             &lt;tr&gt;
+                &lt;td&gt;John&lt;td&gt;
+                &lt;td&gt;25&lt;d&gt;
+             &lt;/tr&gt;
+         &lt;/table&gt; 
+        </pre>
+
+        <table border="1">
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+            </tr>
+            <tr>
+                <td>John</td>
+                <td>25</td>
+            </tr>
+        </table><br>
+
+        <h2>Important Tags</h2>
+        <ul>
+            <li><b>table :</b> Defines the table </li><br>
+            <li><b> &lt;tr&gt; :</b> Table Row </li><br>
+            <li><b>&lt;th&gt; :</b> Table Header (bold + centered)</li><br>
+            <li><b>&lt;td&gt; :</b> Table Data/Cell </li><br>
+        </ul>
+        <img src="asset/table2.png" alt="">
+
+        <!-- practice question -->
+        <h3>Question1</h3>
+        <img src="asset/quest1.png" alt="q1">
+        <h3>Answer 1</h3>
+        <table border="1" cellpadding="10">
+  <tr>
+    <td>
+      <pre>
+&lt;h1&gt;Country List&lt;/h1&gt;
+
+&lt;ul&gt;
+    &lt;li&gt;India
+        &lt;ul&gt;
+            &lt;li&gt;Delhi
+                &lt;ol&gt;
+                    &lt;li&gt;Dwarka&lt;/li&gt;
+                    &lt;li&gt;Vikaspuri&lt;/li&gt;
+                &lt;/ol&gt;
+            &lt;/li&gt;
+            &lt;li&gt;Mumbai&lt;/li&gt;
+            &lt;li&gt;Goa&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/li&gt;
+
+    &lt;li&gt;USA
+        &lt;ul&gt;
+            &lt;li&gt;California&lt;/li&gt;
+            &lt;li&gt;Texas
+                &lt;ol&gt;
+                    &lt;li&gt;Houston&lt;/li&gt;
+                    &lt;li&gt;Austin&lt;/li&gt;
+                    &lt;li&gt;Dallas&lt;/li&gt;
+                &lt;/ol&gt;
+            &lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/li&gt;
+
+    &lt;li&gt;England
+        &lt;ul&gt;
+            &lt;li&gt;London&lt;/li&gt;
+            &lt;li&gt;Oval&lt;/li&gt;
+            &lt;li&gt;Yorkshire&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/li&gt;
+&lt;/ul&gt;
+      </pre>
+    </td>
+  </tr>
+</table>
+
+<h3>Question2</h3>
+<img src="asset/quest4.png" alt="q2" height="200px">
+<h3>Answer 2</h3>
+<table border="1">
+  <tr>
+    <td>
+      <pre>
+&lt;table border="1"&gt;
+    &lt;tr&gt;
+       &lt;td&gt;Name&lt;/td&gt;
+       &lt;td&gt;role&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+       &lt;td&gt;Rohit&lt;/td&gt;
+       &lt;td&gt;Frontend Developer&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Mohit&lt;/td&gt;
+        &lt;td&gt;Backend Developer&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Anjali&lt;/td&gt;
+        &lt;td&gt;Full Stack Developer&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;
+      </pre>
+    </td>
+  </tr>
+</table>
+
+
+<h3>Question 3</h3>
+<img src="asset/quest3.png" alt="q3" height="200px">
+<h3>Answer 3</h3>
+<table border="1">
+  <tr>
+    <td>
+      <pre>
+&lt;table border="1"&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th&gt;Level1&lt;/th&gt;
+            &lt;th&gt;Level2&lt;/th&gt;
+            &lt;th&gt;Level3&lt;/th&gt;
+            &lt;th&gt;Level4&lt;/th&gt;
+            &lt;th&gt;Level5&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;td rowspan="6"&gt;System&lt;/td&gt;
+            &lt;td rowspan="4"&gt;System Apps&lt;/td&gt;
+            &lt;td rowspan="3"&gt;System Env&lt;/td&gt;
+            &lt;td&gt;App Test&lt;/td&gt;
+            &lt;td rowspan="2"&gt;Foo&lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td&gt;App memory&lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td&gt;App test&lt;/td&gt;
+            &lt;td rowspan="2"&gt;bar&lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td&gt;System Env 2&lt;/td&gt;
+            &lt;td&gt;App memory&lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td rowspan="2" colspan="2"&gt;System Memory&lt;/td&gt;
+            &lt;td&gt;Memory Func&lt;/td&gt;
+            &lt;td&gt;Foo&lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Apes test&lt;/td&gt;
+            &lt;td&gt;Bar&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+&lt;/table&gt;
+      </pre>
+    </td>
+  </tr>
+</table>
+
+<!-- question 2 -->
+  <h2>Practice Question</h2>
+<h3>Question1</h3>
+ <img src="asset/quest2.png" alt="quest2" height="600px"> <br>
+ <h3>Question2</h3>
+ <img src="asset/quest6.png" alt="table" height="400px">
+    </div>
+</body>
+
+</html>

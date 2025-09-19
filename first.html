@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML : Hyper Text Markup Language</title>
+</head>
+
+<body>
+  <h1>HTML : Hyper Text Markup Language</h1><br>
+  <p>HTML stands for HyperText Markup Language. It is the standard language used to create and structure the content of
+    a webpage.</p>
+  <ul>
+    <li><span><b>HyperText:</b></span> This refers to the ability to create links that connect web pages to one another,
+      making
+      the web a connected "web" of information.</li><br>
+    <li><b>Markup Language:</b> This means you use "tags" to surround your content, giving that content meaning and
+      structure.
+      You are "marking up" a plain text document.</li>
+  </ul>
+  <div><b>First Websit:</b><span><a
+        href="https://info.cern.ch/hypertext/WWW/TheProject.html">https://info.cern.ch/hypertext/WWW/TheProject.html</a></span>
+  </div>
+  <h3>Install Required Software:</h3>
+  <ol>
+    <li>
+      <h4>Install Visual Studio Code</h4>
+      <p>This is a free piece of software from Microsoft that you will use to write your code.</p>
+      <a href="https://code.visualstudio.com/">https://code.visualstudio.com/</a>
+    </li>
+    <li>
+      <h4>Install Visual Studio Code Extensions</h4>
+      <a href="https://marketplace.visualstudio.com/items?itemName=ms-vscode.live-server">Live Server</a><br>
+      <a href="https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode">Prettier</a>
+      <p>Live Server</p>
+    </li>
+  </ol>
+<br>
+  <!-- Headings -->
+
+  <h2>1: The Heading <span style="color:red;">(&lt;h1&gt; to &lt;h6&gt;)</span></h2>
+
+  <p>
+    <b>What it is:</b> Headings are tags used to define titles and subtitles on your page.
+    They are crucial for creating a logical hierarchy and outline for your content.
+  </p>
+<table border="1" cellspacing="0" cellpadding="8">
+  <tr><td>
+  <pre>
+    &lt;h1&gt;Heading 1&lt;/h1&gt;    
+    &lt;h2&gt;Heading 2&lt;/h2&gt;
+    &lt;h3&gt;Heading 3&lt;/h3&gt;
+    &lt;h4&gt;Heading 4&lt;/h4&gt;
+    &lt;h5&gt;Heading 5&lt;/h5&gt;
+    &lt;h6&gt;Heading 6&lt;/h6&gt;
+  </pre></td></tr>
+</table>
+  <ul>
+    <li>&lt;h1&gt;: The most important heading, typically used only once per page for the main title.</li>
+    <li>&lt;h2&gt;: A major section heading.</li>
+    <li>&lt;h3&gt;: A sub-section heading under an &lt;h2&gt;.</li>
+    <li>...and so on, down to &lt;h6&gt;, the least important heading.</li>
+  </ul>
+  <p>
+    <span><b>The Purpose:</b>The Purpose:</span> To structure your document in a way that is understandable to both
+    humans and machines
+    (like search engines and screen readers). It is not just for making text big; it is for giving the text structural
+    importance.
+  </p>
+<br>
+  <!-- Para tag -->
+  <h2>2. The Paragraph <span style="color:red;">(&lt;p&gt;)</span></h2>
+
+  <p><b>What it is:</b> The paragraph tag is the most common tag you'll use.
+    It's for grouping sentences and blocks of text together.</p>
+
+  <p><b>The Tag:</b> &lt;p&gt;</p>
+
+  <p><b>The Purpose:</b> To define a distinct paragraph of text.
+    Browsers automatically add space before and after a &lt;p&gt; element,
+    separating it from other content.</p>
+
+  <p><b>Example:</b></p>
+  <table border="1" cellspacing="0" cellpadding="8">
+  <tr><td>
+  <pre>
+&lt;p&gt;This is the first paragraph. It contains several sentences about a topic.&lt;/p&gt;
+&lt;p&gt;This is a second, separate paragraph. The browser will display it with a space between.&lt;/p&gt;
+    </pre></td></tr>
+</table>
+<br>
+  <!-- horizontal rule -->
+  <h2>3: HTML Horizontal Rules</h2>
+
+  <p>The &lt;hr&gt; tag defines a thematic break in an HTML page, and is most often displayed as a horizontal rule.</p>
+
+  <p>The &lt;hr&gt; element is used to separate content (or define a change) in an HTML page:</p>
+
+  <p><b>The Purpose:</b> To define a distinct paragraph of text.
+    Browsers automatically add space before and after a &lt;p&gt; element,
+    separating it from other content.</p>
+    <table border="1" cellspacing="0" cellpadding="8">
+  <tr><td>
+  <pre>
+&lt;p&gt;This is the first topic.&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;This &lt;/p&gt;
+    </pre></td></tr>
+</table>
+<br>
+  <!-- horizontal rule -->
+  <h2>4. The Line Break Tag:<span style="color:red;">&lt;br&gt;</span></h2>
+
+  <p>This tag tells the browser, "Stop writing on this line and immediately start on the next one." It's like hitting
+    the Enter key once in a poem or an address.</p>
+
+  <ul>
+    <li><b>Purpose:</b> Creates a single line break.</li>
+    <li><b>Example:</b>codeHtml</li>
+    <li>List</li>
+  </ul>
+<table border="1" cellspacing="0" cellpadding="8">
+  <tr><td>
+  <pre>
+&lt;p&gt;221B Baker Street&lt;br&gt;
+London, England &lt;/p&gt;
+    </pre></td></tr>
+</table>
+<br>
+  <!--List element -->
+  <h2>6. List Elements <span style="color:red;">(&lt;ul&gt;, &lt;ol&gt;, &lt;li&gt;)</span> </h2>
+  <p><b>What it is:</b> These tags are used to create lists. This is a perfect example of nesting.</p>
+  <p><b>The Tags:</b></p>
+
+  <ul>
+    <li>&lt;ul&gt;: An <b>U</b>nordered <b>L</b>ist. It creates a bulleted list.</li>
+    <li>&lt;ol&gt;: An <b>O</b>rdered <b>L</b>ist. It creates a numbered list.</li>
+    <li>&lt;li&gt;: A <b>L</b>ist <b>I</b>tem. Each item in either type of list must be wrapped in an &lt;li&gt; tag.
+    </li>
+  </ul>
+
+  <p><b>The Purpose:</b> To group related items together in a list format.</p>
+  <p><b>Example (Nesting in action):</b></p>
+  <p>The &lt;li&gt; :elements are nested as children inside the &lt;ul&gt; parent.</p>
+  <div>
+    <table border="1" cellspacing="0" cellpadding="8">
+  <tr><td>
+  <pre>
+    <pre>
+  &lt;ul&gt;
+    &lt;li&gt;Item 1&lt;/li&gt;
+    &lt;li&gt;Item 2&lt;/li&gt;
+    &lt;li&gt;Item 3&lt;/li&gt;
+  &lt;/ul&gt;
+
+  &lt;ol&gt;
+    &lt;li&gt;First&lt;/li&gt;
+    &lt;li&gt;Second&lt;/li&gt;   
+    &lt;li&gt;Third&lt;/li&gt;
+  &lt;/ol&gt;
+    </pre></td></tr>
+</table>
+  </div>
+<br>
+  <!-- anchor tag  -->
+
+  <h2>7: The Anchor Tag <span style="color:red;">(&lt;a&gt;)</span></h2>
+
+  <p><b>What it is:</b> The Anchor tag is what makes the web "hypertext." It is used to create a hyperlink to another
+    webpage, a file, or a location within the same page.</p>
+
+  <p><b>The Tag:</b> &lt;a&gt;</p>
+
+  <p><b>The Purpose:</b> To make text (or an image) clickable, allowing users to navigate. It requires an attribute
+    called <b>href</b> (hypertext reference) to specify the destination URL.</p>
+
+  <p><b>Example:</b></p>
+<table border="1" cellspacing="0" cellpadding="8">
+  <tr><td>
+  <pre>
+&lt;a href="https://www.coderarmy.in/"&gt;Visit Coder Army&lt;/a&gt;
+  </pre>
+  </td></tr>
+</table>
+
+  <h3>HTML Links - The target Attribute</h3>
+
+  <p>By default, the linked page will be displayed in the current browser window. To change this, you must specify
+    another target for the link.</p>
+
+  <p><b>The <code>target</code> attribute</b> specifies where to open the linked document.</p>
+
+  <p>The <code>target</code> attribute can have one of the following values:</p>
+
+  <ul>
+    <li><code>_self</code> – Default. Opens the document in the same window/tab as it was clicked.</li>
+    <li><code>_blank</code> – Opens the document in a new window or tab.</li>
+  </ul>
+  <br>
+  <!-- Image tag -->
+    <h2>8: The Image Tag <span style="color:red;">(&lt;img&gt;)</span></h2>
+
+  <p><b>What it is:</b> The Image tag is a <b>self-closing tag</b> used to embed an image onto your page.</p>
+
+  <p><b>The Tag:</b> &lt;img&gt;</p>
+
+  <p><b>The Purpose:</b> To display a visual image. It requires two main attributes:</p>
+
+  <ul>
+    <li><b>src</b> (source): The path or URL to the image file. This is mandatory.</li>
+    <li><b>alt</b> (alternative text): A description of the image. This is vital for accessibility (screen readers for the visually impaired will read this out) and for when the image fails to load.</li>
+  </ul>
+
+  <p><b>Example:</b></p>
+<table border="1" cellspacing="0" cellpadding="8">
+  <tr><td>
+  <pre>
+<p style="color:red;"></p>&lt;img src="image.jpg" alt="Description of the image"&gt;</p></pre></td></tr>
+</table>
+  
+
+  <br><br><br><br><br><br>
+</body>
+
+</html>
